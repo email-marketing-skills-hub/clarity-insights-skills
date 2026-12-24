@@ -1,5 +1,7 @@
 # Clarity Insights Skills - Automations.app
 
+![Clarity Insights heatmap and behavior analysis cover](assets/cover.png)
+
 **If these skills help, [please give this repository a star ⭐](https://github.com/email-marketing-skills-hub/clarity-insights-skills).**
 
 [Automations.app](https://automations.app/) · [MIT License](LICENSE)
