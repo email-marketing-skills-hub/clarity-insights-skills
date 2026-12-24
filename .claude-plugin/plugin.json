@@ -1,0 +1,29 @@
+{
+  "name": "clarity-insights-skills",
+  "displayName": "Clarity Insights Skills - Automations.app",
+  "version": "1.0.0",
+  "description": "17 advanced Microsoft Clarity (MSFT) Insights Agent Skills for behavioral metric contracts, heatmap confidence, click and scroll diagnosis, conversion maps, content and user intent, performance and script errors, funnel evidence, cohort mix, export limits, and consent-aware CRO decisions.",
+  "author": {
+    "name": "Automations.app",
+    "url": "https://automations.app/"
+  },
+  "homepage": "https://automations.app/",
+  "repository": "https://github.com/email-marketing-skills-hub/clarity-insights-skills",
+  "icon": "./.claude-plugin/icon.png",
+  "license": "MIT",
+  "keywords": [
+    "Clarity",
+    "Microsoft Clarity",
+    "MSFT",
+    "Clarity Insights",
+    "heatmaps",
+    "behavior analytics",
+    "conversion rate optimization",
+    "CRO",
+    "data export API",
+    "rage clicks",
+    "dead clicks",
+    "user intent",
+    "agent skills"
+  ]
+}
